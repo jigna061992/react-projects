@@ -1,0 +1,21 @@
+.header{
+  display:flex;
+   justify-content : center;
+  align-items : center;
+  height: 20px;
+  background-color: #ddd;
+}
+
+.table-div {
+  padding: 20px;
+  font-family: sans-serif
+}
+table{
+width: 100%; 
+border-collapse: collapse;
+text-align: left
+}
+.heading-row{
+  background-color: #f4f4f4;
+  border-bottom : 2px solid #ddd
+}

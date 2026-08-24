@@ -8,7 +8,7 @@ const stuObj = {
 function StudentProfile() {
   return (
     <>
-     
+     <h1>Student Profile</h1>
     <p>Name : {stuObj.name}</p>
     <p>Course : {stuObj.course}</p>
     <p>Course : {stuObj.EngineeringCollege}</p>

@@ -73,7 +73,7 @@ function RegistrationForm(){
       <label className="form-label">Course:</label>
         <select name = 'course' 
             value={formData.course} 
-            onChange={hamdleChange}>
+            onChange={handleChange}>
          
           <option value="Javascript">Javascript</option>
           <option value="html">Html</option>

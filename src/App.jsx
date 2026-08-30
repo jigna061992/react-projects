@@ -12,6 +12,9 @@ import StudentState from './component/day4/StudentState'
 import ProductQuantity from './component/day4/ProductQuantity'
 import Form from './component/day5/Form'
 import StudentData from './component/day5/student/StudentData'
+import ArrayUpdate from './component/day6/revision/ArrayUpdate'
+import ArrayDelete from './component/day6/revision/ArrayDelete'
+import StudentFormData from './component/day6/revision/StudentFormData'
 
 
 
@@ -31,7 +34,10 @@ function App(){
       {/* <Student /> */}
       {/* <ProductQuantity/> */}
       {/* <Form /> */}
-      <StudentData />
+      {/* <StudentData /> */}
+      {/* <ArrayUpdate /> */}
+      {/* <ArrayDelete /> */}
+      <StudentFormData />
      
       {/* <ReactTable /> */}
     </>

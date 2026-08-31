@@ -8,6 +8,7 @@ const initialFormState = {
   age: "",
   course: "",
   gender: "",
+  status: false,
 };
 const initialErrors = {
   name: "",
@@ -20,6 +21,7 @@ const initialErrors = {
 function StudentFormData(){
   const [formData ,setFormData] =useState(initialFormState);
   const [errors, setErrors] = useState(initialErrors);
+
   const [ submitFormData ,setSubmitFormData] = useState(() => {
     const saved = localStorage.getItem('students');
     // return saved ? JSON.parse(saved) : [];
@@ -90,6 +92,7 @@ function StudentFormData(){
     if (!validate()) {
       return;
     }
+    
     console.log(formData);
       if (editingId) {
         // EDIT MODE
@@ -130,6 +133,15 @@ function handleEdit(student) {
     setFormData(initialFormState);
     setErrors(initialErrors);   // old error messages remove
     setEditingId(null);
+}
+function handleStatus(statusId){
+  setSubmitFormData((prevData) =>
+    prevData.map((student) =>
+      student.id === statusId ? 
+      {...student ,status : !student.status} : 
+      student
+    )
+  );
 }
   function handleDelete(idToDelete) {
   setSubmitFormData((prevList) =>
@@ -246,7 +258,8 @@ function handleEdit(student) {
     <StudentTable 
       students={submitFormData} 
       onDelete= {handleDelete}
-      onEdit={handleEdit} />
+      onEdit={handleEdit}
+      toggleStatus={handleStatus} />
     </>
   );
 }

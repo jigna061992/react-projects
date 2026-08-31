@@ -1,4 +1,4 @@
-function StudentTable({ students ,onDelete ,onEdit }) {
+function StudentTable({ students ,onDelete ,onEdit ,toggleStatus }) {
   if (students.length === 0) {
     return <p>No students registered yet.</p>;
   }
@@ -13,6 +13,7 @@ function StudentTable({ students ,onDelete ,onEdit }) {
           <th>Age</th>
           <th>Course</th>
           <th>Gender</th>
+          <th>Status</th>
           <th>Action</th>
         </tr>
       </thead>
@@ -25,6 +26,11 @@ function StudentTable({ students ,onDelete ,onEdit }) {
             <td>{student.age}</td>
             <td>{student.course}</td>
             <td>{student.gender}</td>
+            <td>
+              <button onClick={() => toggleStatus(student.id)}>
+                {student.status? 'Active' : "Inctive"}
+              </button>
+            </td>
            
             <td>
               <button onClick={() => onEdit(student)}>Edit</button>

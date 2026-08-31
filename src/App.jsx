@@ -15,7 +15,8 @@ import StudentData from './component/day5/student/StudentData'
 import ArrayUpdate from './component/day6/revision/ArrayUpdate'
 import ArrayDelete from './component/day6/revision/ArrayDelete'
 import StudentFormData from './component/day6/revision/StudentFormData'
-
+import ButtonComponent from './component/day7/useEffectTask/ButtonComponent'
+import StudentForm from './component/day7/useEffectTask/StudentForm'
 
 
 
@@ -37,7 +38,9 @@ function App(){
       {/* <StudentData /> */}
       {/* <ArrayUpdate /> */}
       {/* <ArrayDelete /> */}
-      <StudentFormData />
+      {/* <StudentFormData /> */}
+      {/* <ButtonComponent /> */}
+      <StudentForm />
      
       {/* <ReactTable /> */}
     </>

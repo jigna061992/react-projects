@@ -17,7 +17,7 @@ import ArrayDelete from './component/day6/revision/ArrayDelete'
 import StudentFormData from './component/day6/revision/StudentFormData'
 import ButtonComponent from './component/day7/useEffectTask/ButtonComponent'
 import StudentForm from './component/day7/useEffectTask/StudentForm'
-
+import UserData from './component/day8/fetchApi/UserData'
 
 
 function App(){
@@ -40,9 +40,10 @@ function App(){
       {/* <ArrayDelete /> */}
       {/* <StudentFormData /> */}
       {/* <ButtonComponent /> */}
-      <StudentForm />
+      {/* <StudentForm /> */}
      
       {/* <ReactTable /> */}
+      <UserData />
     </>
    )
 }

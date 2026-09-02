@@ -100,3 +100,74 @@ The students should remain after refreshing the browser.
   -day7
    -useEffect
     -StudentForm.jsx
+    TASK 1 – USERS API
+
+Create a simple *User List application* using a public API.
+
+Use:
+
+https://jsonplaceholder.typicode.com/users
+
+### Requirements
+
+* Fetch users from the API.
+* Use useEffect for the API call.
+* Store the response in State.
+* Display users in a table.
+* Use map() to display the users.
+* Display:
+
+  * ID
+  * Name
+  * Email
+  * Phone
+  * Website
+
+---
+TASK 2 – LOADING & ERROR HANDLING
+
+Add proper loading and error handling.
+
+### Requirements
+
+### Loading
+
+While the API request is running, display:
+
+text
+Loading...
+
+
+### Error
+
+If the API request fails, display an error message.
+
+### Success
+
+After the API successfully loads:
+
+* Hide the loading message.
+* Hide the error message.
+* Display the user table.
+
+---
+
+# 🛠️ TASK 3 – USER DETAILS
+
+Add a *View Details* button for each user.
+
+When the button is clicked:
+
+* Display the selected user's details.
+* Show:
+
+  * Name
+  * Email
+  * Phone
+  * Website
+  * Company
+  * Address
+
+Use State to keep track of the selected user.
+
+---

@@ -1,0 +1,94 @@
+.user-data {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+}
+
+.user-data h1 {
+  font-size: 22px;
+  margin-bottom: 16px;
+}
+
+/* Loading state */
+.loading-text {
+  color: #6b7280;
+  font-style: italic;
+}
+
+/* Error state */
+.error-text {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  padding: 10px 14px;
+  border-radius: 6px;
+}
+
+/* Table */
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+.user-table th,
+.user-table td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.user-table th {
+  background: #f3f4f6;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #4b5563;
+}
+
+.user-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* View button */
+.view-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.view-btn:hover {
+  background: #1d4ed8;
+}
+
+/* User details panel */
+.user-details {
+  margin-top: 24px;
+  padding: 16px 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.user-details h2 {
+  margin-top: 0;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.user-details p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.user-details p strong {
+  display: inline-block;
+  width: 110px;
+  color: #374151;
+}

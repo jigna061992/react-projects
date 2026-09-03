@@ -1,0 +1,46 @@
+.details-page {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.details-page .back-link {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: #0284c7;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.details-page .back-link:hover {
+  text-decoration: underline;
+}
+
+.details-page h1 {
+  margin-bottom: 1rem;
+}
+
+.details-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.details-list li {
+  padding: 0.75rem 1.25rem;
+  border-bottom: 2px solid #e2e8f0;
+  margin:2px
+ 
+}
+
+.details-list li:last-child {
+  border-bottom: none;
+}
+
+.details-status {
+  padding: 2rem 0;
+  color: #475569;
+}

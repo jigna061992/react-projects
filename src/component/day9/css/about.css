@@ -1,0 +1,14 @@
+.about-page {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.about-page h1 {
+  margin-bottom: 0.5rem;
+}
+
+.about-page p {
+  color: #475569;
+  line-height: 1.6;
+}
